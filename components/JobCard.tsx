@@ -58,7 +58,7 @@ export default function JobCard({ job, onEdit, onDelete, onStatusChange }: Props
       className="paper-card group overflow-hidden transition-shadow duration-200 hover:shadow-md"
     >
       <div className="p-3 pb-2.5">
-        {/* Header row — ruled like an index card */}
+        {/* Header row, ruled like an index card */}
         <div className="card-rule flex items-start justify-between gap-2 pb-2 mb-2">
           <div {...attributes} {...listeners}
             className="cursor-grab active:cursor-grabbing flex-shrink-0 mt-0.5 transition-colors"
@@ -75,7 +75,7 @@ export default function JobCard({ job, onEdit, onDelete, onStatusChange }: Props
           </span>
         </div>
 
-        {/* Role — typed on the card */}
+        {/* Role, typed on the card */}
         <p className="type text-[12px] leading-snug mb-2" style={{ color: "var(--ink-soft)" }}>
           {job.role}
         </p>

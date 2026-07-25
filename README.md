@@ -1,31 +1,34 @@
-# JobFlow
+# Dossier
 
 **Live Demo:** [job-flow-jade.vercel.app](https://job-flow-jade.vercel.app)
 
-A Kanban-style job application tracker. Drag and drop your applications through every stage of the hiring pipeline — from wishlist to offer — with deadline tracking, priority flags, and a statistics dashboard.
+A Kanban-style job application tracker. Drag and drop your applications through every stage of the hiring pipeline, from wishlist to offer, with deadline tracking, priority flags, and a statistics dashboard.
 
-![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-3ECF8E?logo=supabase&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-5-2D3748?logo=prisma&logoColor=white)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com/)
+[![Prisma](https://img.shields.io/badge/Prisma-5-2D3748?logo=prisma&logoColor=white)](https://www.prisma.io/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![NextAuth.js](https://img.shields.io/badge/NextAuth.js-4-black?logo=auth0&logoColor=white)](https://next-auth.js.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Design
 
-A paper dossier desk: warm cream ground, manila-folder columns with real folder tabs, applications as ruled index cards, priorities as tilted rubber stamps, Courier Prime typewriter labels — and an offer celebration styled as a priority telegram.
+A paper dossier desk: warm cream ground, manila-folder columns with real folder tabs, applications as ruled index cards, priorities as tilted rubber stamps, Courier Prime typewriter labels, and an offer celebration styled as a priority telegram.
 
 ## Features
 
-- **Kanban Board** — drag-and-drop index cards across 5 folders: Wishlist → Applied → Interview → Offer → Rejected
-- **Quick Advance** — one-click button to move an application to the next stage
-- **Application Details** — company, role, location, salary, deadline, priority, notes, and applied date
-- **Priority Flags** — color-coded High / Medium / Low badges on every card
-- **Deadline Tracking** — overdue deadlines are highlighted in red automatically
-- **Search & Filter** — filter by company name, role, or priority level
-- **Statistics Dashboard** — pipeline charts showing application counts per stage
-- **Offer Confetti** — celebration animation when an application reaches the Offer stage
-- **Sample Data** — one-click seed to pre-populate the board for demos
-- **GitHub OAuth** — sign in to keep your board private and persistent
-- **View Toggle** — switch between the Board view and Stats view
+- **Kanban Board**: drag-and-drop index cards across 5 folders: Wishlist → Applied → Interview → Offer → Rejected
+- **Quick Advance**: one-click button to move an application to the next stage
+- **Application Details**: company, role, location, salary, deadline, priority, notes, and applied date
+- **Priority Flags**: color-coded High / Medium / Low badges on every card
+- **Deadline Tracking**: overdue deadlines are highlighted in red automatically
+- **Search & Filter**: filter by company name, role, or priority level
+- **Statistics Dashboard**: pipeline charts showing application counts per stage
+- **Offer Confetti**: celebration animation when an application reaches the Offer stage
+- **Sample Data**: one-click seed to pre-populate the board for demos
+- **GitHub OAuth**: sign in to keep your board private and persistent
+- **View Toggle**: switch between the Board view and Stats view
 
 ## Tech Stack
 
@@ -53,8 +56,8 @@ A paper dossier desk: warm cream ground, manila-folder columns with real folder 
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/jobflow.git
-cd jobflow
+git clone https://github.com/Abudora-0/Dossier.git
+cd Dossier
 npm install
 ```
 
@@ -106,4 +109,4 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## License
 
-MIT
+Distributed under the MIT License. See [LICENSE](LICENSE) for details.

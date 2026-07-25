@@ -1,4 +1,4 @@
-# JobFlow — How to Run
+# Dossier: How to Run
 
 ## Prerequisites
 - Node.js v18+ installed
@@ -10,7 +10,7 @@
 ## 1. Install Dependencies
 
 ```powershell
-cd D:\Projects\jobflow
+cd D:\Projects\dossier
 npm install
 ```
 
@@ -18,7 +18,7 @@ npm install
 
 ## 2. Set Up Environment Variables
 
-Make sure `.env` exists at `D:\Projects\jobflow\.env`:
+Make sure `.env` exists at `D:\Projects\dossier\.env`:
 
 ```env
 DATABASE_URL="your-supabase-connection-string"
@@ -35,7 +35,7 @@ GITHUB_SECRET="your-github-oauth-client-secret"
 1. Go to https://github.com/settings/developers
 2. Click **"New OAuth App"**
 3. Fill in:
-   - **Application name:** `JobFlow`
+   - **Application name:** `Dossier`
    - **Homepage URL:** `http://localhost:3000`
    - **Authorization callback URL:** `http://localhost:3000/api/auth/callback/github`
 4. Copy the **Client ID** and **Client Secret** into `.env`
@@ -119,7 +119,7 @@ http://localhost:3000
 ## Folder Structure
 
 ```
-jobflow/
+dossier/
 ├── app/
 │   ├── api/
 │   │   ├── auth/[...nextauth]/   # NextAuth handler

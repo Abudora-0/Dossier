@@ -3,9 +3,13 @@
 import { useState, useEffect } from "react";
 import { X } from "lucide-react";
 import { Job } from "@/app/dashboard/page";
+import Select from "./Select";
+import DatePicker from "./DatePicker";
 
 const STATUSES = ["wishlist", "applied", "interview", "offer", "rejected"];
 const PRIORITIES = ["low", "medium", "high"];
+const STATUS_OPTIONS = STATUSES.map(s => ({ value: s, label: s.charAt(0).toUpperCase() + s.slice(1) }));
+const PRIORITY_OPTIONS = PRIORITIES.map(p => ({ value: p, label: p.charAt(0).toUpperCase() + p.slice(1) }));
 
 interface Props {
   job: Partial<Job> | null;
@@ -94,15 +98,11 @@ export default function JobModal({ job, onSave, onClose }: Props) {
             <div className="grid grid-cols-2 gap-5">
               <div>
                 <label className="type-label mb-1 block">Status</label>
-                <select value={form.status} onChange={e => setForm(p => ({ ...p, status: e.target.value }))} className="input-field">
-                  {STATUSES.map(s => <option key={s} value={s}>{s.charAt(0).toUpperCase() + s.slice(1)}</option>)}
-                </select>
+                <Select value={form.status} onChange={v => setForm(p => ({ ...p, status: v }))} options={STATUS_OPTIONS} />
               </div>
               <div>
                 <label className="type-label mb-1 block">Priority</label>
-                <select value={form.priority} onChange={e => setForm(p => ({ ...p, priority: e.target.value }))} className="input-field">
-                  {PRIORITIES.map(p => <option key={p} value={p}>{p.charAt(0).toUpperCase() + p.slice(1)}</option>)}
-                </select>
+                <Select value={form.priority} onChange={v => setForm(p => ({ ...p, priority: v }))} options={PRIORITY_OPTIONS} />
               </div>
             </div>
 
@@ -131,11 +131,11 @@ export default function JobModal({ job, onSave, onClose }: Props) {
             <div className="grid grid-cols-2 gap-5">
               <div>
                 <label className="type-label mb-1 block">Applied date</label>
-                <input type="date" value={form.appliedAt} onChange={e => setForm(p => ({ ...p, appliedAt: e.target.value }))} className="input-field" />
+                <DatePicker value={form.appliedAt} onChange={v => setForm(p => ({ ...p, appliedAt: v }))} />
               </div>
               <div>
                 <label className="type-label mb-1 block">Deadline</label>
-                <input type="date" value={form.deadline} onChange={e => setForm(p => ({ ...p, deadline: e.target.value }))} className="input-field" />
+                <DatePicker value={form.deadline} onChange={v => setForm(p => ({ ...p, deadline: v }))} />
               </div>
             </div>
 

@@ -11,9 +11,9 @@ const courierPrime = Courier_Prime({
 });
 
 export const metadata: Metadata = {
-  title: "JobFlow — Application Dossier",
+  title: "Dossier: Job Application Tracker",
   description: "Track your job hunt like a case file: a paper Kanban desk with deadlines, priorities and stats.",
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: "/favicon.ico" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

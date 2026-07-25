@@ -133,16 +133,16 @@ export default function DashboardPage() {
         style={{ background: "var(--paper)", borderBottom: "1px solid var(--card-edge)", boxShadow: "0 1px 3px rgba(70,55,25,0.08)" }}>
         <div className="max-w-[1600px] mx-auto px-4 sm:px-6 h-14 flex items-center gap-4">
           <div className="flex items-center gap-2.5 flex-shrink-0">
-            <Logo size={30} />
+            <Logo size={38} />
             <div className="hidden sm:block">
-              <span className="type font-bold text-[16px] leading-none tracking-tight">JobFlow</span>
+              <span className="type font-bold text-[19px] leading-none tracking-tight">Dossier</span>
               <p className="type-label leading-none mt-0.5" style={{ color: "var(--ink-faint)", fontSize: 8.5 }}>
-                Application dossier
+                Job application tracker
               </p>
             </div>
           </div>
 
-          {/* View toggle — file tabs */}
+          {/* View toggle, file tabs */}
           <div className="flex items-end gap-1 ml-2 self-end">
             {(["board", "stats"] as View[]).map(v => (
               <button key={v} onClick={() => setView(v)}

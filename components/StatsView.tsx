@@ -58,7 +58,7 @@ export default function StatsView({ jobs }: { jobs: Job[] }) {
     return (
       <div className="flex items-center justify-center h-64">
         <p className="type text-[13px]" style={{ color: "var(--ink-faint)" }}>
-          — Empty docket. File some applications to see stats. —
+          · Empty docket. File some applications to see stats. ·
         </p>
       </div>
     );

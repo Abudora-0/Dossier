@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 /* ────────────────────────────────────────────────
-   JOBFLOW — the paper dossier desk
+   JOBFLOW: the paper dossier desk
    cream desk · manila folders · index cards ·
    typewriter labels · rubber stamps
    ──────────────────────────────────────────────── */
@@ -230,7 +230,7 @@ textarea.input-field:focus { border-color: var(--stamp-red); }
   border: 1px solid var(--card-edge);
 }
 
-/* legacy alias — paper panels */
+/* legacy alias for paper panels */
 .glass {
   background: var(--paper);
   border: 1px solid var(--card-edge);

@@ -178,7 +178,7 @@ export default function KanbanBoard({ jobs, onUpdate, onDelete, onEdit, onAdd }:
                             onMouseEnter={e => (e.currentTarget.style.opacity = "0.85")}
                             onMouseLeave={e => (e.currentTarget.style.opacity = "0.55")}>
                             <p className="type text-[11px]" style={{ color: col.color }}>
-                              — {col.hint} —
+                              · {col.hint} ·
                             </p>
                           </button>
                         )}
