@@ -85,15 +85,15 @@ export default function KanbanBoard({ jobs, onUpdate, onDelete, onEdit, onAdd }:
       {showConfetti && <Confetti onClose={() => setShowConfetti(false)} />}
 
       {/* Search + Filter bar */}
-      <div className="flex items-center gap-4 flex-wrap">
-        <div className="relative flex-1 max-w-sm">
-          <Search className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4" style={{ color: "var(--ink-faint)" }} />
+      <div className="flex items-center gap-x-4 gap-y-3 flex-wrap">
+        <div className="relative w-full min-w-0 sm:flex-1 sm:max-w-sm">
+          <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4" style={{ color: "var(--ink-faint)" }} />
           <input
             value={search}
             onChange={e => setSearch(e.target.value)}
             placeholder="Search company or role…"
             className="input-field"
-            style={{ background: "transparent", paddingLeft: "3.5rem", paddingRight: "2.25rem" }}
+            style={{ background: "transparent", paddingLeft: "2rem", paddingRight: "2.25rem" }}
           />
           {search && (
             <button onClick={() => setSearch("")}
@@ -105,7 +105,7 @@ export default function KanbanBoard({ jobs, onUpdate, onDelete, onEdit, onAdd }:
         </div>
 
         {/* priority filter as stamp toggles */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 flex-wrap">
           <span className="type-label" style={{ color: "var(--ink-faint)" }}>Priority:</span>
           {["all", "high", "medium", "low"].map(p => (
             <button key={p} onClick={() => setPriorityFilter(p)}

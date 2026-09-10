@@ -131,7 +131,7 @@ export default function DashboardPage() {
       {/* Desk-top header */}
       <header className="sticky top-0 z-20"
         style={{ background: "var(--paper)", borderBottom: "1px solid var(--card-edge)", boxShadow: "0 1px 3px rgba(70,55,25,0.08)" }}>
-        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 h-14 flex items-center gap-4">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 flex flex-wrap items-center gap-x-3 gap-y-2 py-2 sm:py-0 sm:h-14 sm:flex-nowrap sm:gap-4">
           <div className="flex items-center gap-2.5 flex-shrink-0">
             <Logo size={38} />
             <div className="hidden sm:block">
@@ -143,7 +143,7 @@ export default function DashboardPage() {
           </div>
 
           {/* View toggle, file tabs */}
-          <div className="flex items-end gap-1 ml-2 self-end">
+          <div className="flex items-end gap-1 order-3 w-full sm:order-none sm:w-auto sm:ml-2 sm:self-end">
             {(["board", "stats"] as View[]).map(v => (
               <button key={v} onClick={() => setView(v)}
                 className="type-label px-4 pt-2 pb-2.5 transition-colors cursor-pointer"
@@ -164,7 +164,8 @@ export default function DashboardPage() {
             </div>
           )}
 
-          <div className="ml-auto flex items-center gap-2">
+          {/* Actions */}
+          <div className="order-4 w-full flex items-center justify-end gap-2 sm:order-none sm:w-auto sm:ml-auto">
             {jobs.length === 0 && (
               <button onClick={seedData} disabled={seeding} className="ghost-btn">
                 <Sparkles className="w-3.5 h-3.5" />
@@ -174,7 +175,11 @@ export default function DashboardPage() {
             <button onClick={() => setShowModal(true)} className="ink-btn">
               <Plus className="w-3.5 h-3.5" /> File new
             </button>
-            <div className="w-px h-5 mx-1" style={{ background: "var(--card-edge)" }} />
+            <div className="hidden sm:block w-px h-5 mx-1" style={{ background: "var(--card-edge)" }} />
+          </div>
+
+          {/* Account */}
+          <div className="order-2 ml-auto flex items-center gap-2 sm:order-none sm:ml-0">
             {session?.user?.image && (
               <img src={session.user.image} alt="avatar"
                 className="w-7 h-7 rounded-full"
